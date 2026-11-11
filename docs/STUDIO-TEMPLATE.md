@@ -31,7 +31,7 @@ Read: this repository at `a12e4b0` (4 commits; `README.md`,
 | What exists | What does not |
 |---|---|
 | Eleven axes: four that describe a project (language stack, engine, animation, genre), seven that decide (scope, reuse, load, dual-target cost, determinism class, time-to-playable, synergy) | Any code, schema, or machine-readable form of a path. A "path" is prose |
-| A selection method and a worked slate (14 titles scored) | A check that a scored row is true: eleven of the slate's cells are marked *assumed* in the document itself |
+| A selection method and a worked slate (14 titles scored) | A check that a scored row is true: the word *assumed* appears twelve times in the slate table in the document itself |
 | The doctrine in one sentence (Axis 3): neural proposes, motion freezes to rig / curve data, video is reference only | The stages, freeze points, artifacts and gates that make the sentence operational |
 | The rule that every combination names its Torogao layer or records a TOROGAO-MODEL-GAP | A register of those gaps, and a link from a path to a Torogao template |
 | Production kits named by genre (node / story, card, grid, tick sim, rhythm) | The kits' contents, and any asset or UI/UX kit |
