@@ -248,3 +248,30 @@ For the Owner:
 - **Voice route** — the same open question as in the lumen plan.
 - **Finish** (shading, line, post) has no instrument. By eye
   only, or is a measured comparison wanted?
+
+## 8. Findings from the per-repo plans (added the same night)
+
+Each of the 39 public repositories on the account now has a plan
+on a local `pax/` branch (`docs/PHORGE-PLAN.md`; this repository's
+is this document; torogao's is a pointer to its existing plans).
+Four findings change this template:
+
+1. **The UI/UX kit has a home already.** `game_templates` holds
+   the shell (menu, pause, settings, save / load, age gate) in six
+   engine flavours on one shared contract. §3.2 becomes a diff
+   against that contract (its plan, G1–G3), not a greenfield build,
+   and the first question in §7 is answered: `game_templates`.
+2. **Axis 2 is contradicted in practice.** Phorge says Unity,
+   Unreal, Ren'Py and RPG Maker are study targets, never build
+   targets. `game_templates` ships shells for all four, and four
+   jam entries name C# / Unity or C++ / Unreal as their language.
+   A ruling is needed: study exercises, or a new row on the axis.
+3. **The jam programme's quality bar carries numbers with no
+   source on primo.** All fifteen jam repositories state a
+   Laplace3D-only bar with numeric criteria cited to a parity
+   document that was not found on this machine. The bar is now the
+   whole library; the numbers need a source or re-derivation on
+   the instrument (each jam plan, J1–J2).
+4. **Fourteen of fifteen jam entries are at 1.0.0 as single web
+   files** — outside the dual-target law as written. Whether
+   demonstrators are exempt is not stated anywhere read.
