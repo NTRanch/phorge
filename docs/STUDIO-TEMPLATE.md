@@ -244,7 +244,7 @@ Taken under the standing rulings (itemized for review):
 
 For the Owner:
 
-- **Home of the UI/UX kit** — a Torogao layer, or `game_templates`?
+- **Home of the UI/UX kit** — answered by §8: `game_templates`.
 - **Voice route** — the same open question as in the lumen plan.
 - **Finish** (shading, line, post) has no instrument. By eye
   only, or is a measured comparison wanted?
@@ -261,17 +261,47 @@ Four findings change this template:
    engine flavours on one shared contract. §3.2 becomes a diff
    against that contract (its plan, G1–G3), not a greenfield build,
    and the first question in §7 is answered: `game_templates`.
-2. **Axis 2 is contradicted in practice.** Phorge says Unity,
-   Unreal, Ren'Py and RPG Maker are study targets, never build
-   targets. `game_templates` ships shells for all four, and four
-   jam entries name C# / Unity or C++ / Unreal as their language.
-   A ruling is needed: study exercises, or a new row on the axis.
-3. **The jam programme's quality bar carries numbers with no
-   source on primo.** All fifteen jam repositories state a
-   Laplace3D-only bar with numeric criteria cited to a parity
-   document that was not found on this machine. The bar is now the
-   whole library; the numbers need a source or re-derivation on
-   the instrument (each jam plan, J1–J2).
+2. **Engine axis — ruled (D-1263).** See §9.
+3. **The jam programme's quality-bar numbers have a source
+   (D-1264):** `~/.local/share/ntranch/assets/animation-laplace-parity-20261027/PARITY.md` (sha256 `a37645bd…e532e7`).
+   The fifteen jam plans now cite it; what remains is checking each
+   chapter's numbers against it and widening the chapter to the
+   whole library.
 4. **Fourteen of fifteen jam entries are at 1.0.0 as single web
    files** — outside the dual-target law as written. Whether
    demonstrators are exempt is not stated anywhere read.
+
+## 9. Engine axis: target profiles (Owner ruling D-1263)
+
+*In one line:* the estate authors and builds in one place and can
+emit a project shaped for any engine.
+
+- **Authoring and build home:** Torogao + Lumen. Torogao stays the
+  singular build engine of record.
+- **Target profiles:** Unity, Unreal, Ren'Py, RPG Maker and Godot.
+  The estate builds *as if for* any of them, emitted from inside
+  Torogao / Lumen. They are not second build engines.
+- **Export contract**, three parts per profile: the **project
+  shell** (`game_templates` holds one per profile), the **asset
+  formats** the profile ingests, and the **runtime shims** that
+  carry estate systems (settings, saves, safety surfaces,
+  deterministic core) into it.
+- The four jam entries naming Unity or Unreal are correct as target
+  intent.
+
+Effect on this template: stage T6 (assemble) gains a second output
+beside the Torogao build — an *emit to profile* step, gated by the
+export contract. New modules:
+
+- **P11 — Export contract, written.** Per profile: shell, asset
+  formats, shims; what is proven and what is not. Gate: every cell
+  cites a file or says unproven.
+- **P12 — One profile end to end.** Emit one small title to the
+  Godot profile (its shell is the only one graded runnable) and
+  open it headless. Needs P11.
+- **P13 — Phorge's own Axis 2 text.** `README.md`, `docs/PIPELINE.md`
+  and `docs/DECISION-TREES.md` still say "study targets, never build
+  targets". They need rewording to the ruling; not done in this
+  document's commits — a named follow-on for the Phorge gate.
+
+Module count is now 13. P11 is unblocked today.
