@@ -4,14 +4,20 @@ Phorge is the Nice Thoughts Ranch game creation pipeline: one deterministic deci
 
 A Nice Thoughts Ranch project.
 
-## The four axes, compactly
+<div align="center">
+
+<details>
+<summary><strong>The four axes, compactly</strong></summary>
 
 1. **Language** — a project declares a *stack*, not a language: one primary plus any of embedded scripting, shader, tooling, and a language-agnostic data layer (RON tables with refusing loaders). Rust is the default primary; Lua is the designated mix-in; GDScript is the fast-iteration primary.
 2. **Engine** — Torogao is the singular build engine of record. Bevy, Godot 4, and a custom Rust host are the build routes. Unity, Unreal, Ren'Py, RPG Maker, and GameMaker are study targets: clean-room spec sources, never build targets.
 3. **Animation** — 2D stills/CG, frame-by-frame sprites and pixel art, 2D puppet rigs (Inochi2D), 3D skeletal rigs with morph targets, cel loops, composites, parallax plates, kinetic UI. Live2D Cubism is studied and read; production builds in Inochi2D. Video is reference only, never shipped.
 4. **Genre** — each genre resolves to a production kit (node/story, card, grid, tick sim, rhythm) or to a named exception: a locked-timestep craft title, or pipeline-excluded.
 
-## Master pipeline
+</details>
+
+<details>
+<summary><strong>Master pipeline</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -26,7 +32,10 @@ flowchart TD
     G -->|No| J["Record TOROGAO-MODEL-GAP<br/>named, tracked, blocking"]
 ```
 
-## Axis 1 — Language tree
+</details>
+
+<details>
+<summary><strong>Axis 1 — Language tree</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -44,7 +53,10 @@ flowchart TD
     I --> J
 ```
 
-## Axis 2 — Engine tree
+</details>
+
+<details>
+<summary><strong>Axis 2 — Engine tree</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -56,7 +68,10 @@ flowchart TD
     E -->|No| G["Record TOROGAO-MODEL-GAP<br/>and stop: the shape is<br/>not buildable yet"]
 ```
 
-## Axis 3 — Animation tree
+</details>
+
+<details>
+<summary><strong>Axis 3 — Animation tree</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -67,7 +82,10 @@ flowchart TD
     A -->|A video clip| F["Reference only:<br/>study it, freeze the motion<br/>to rig/curve data,<br/>never ship the video"]
 ```
 
-## Axis 4 — Genre tree
+</details>
+
+<details>
+<summary><strong>Axis 4 — Genre tree</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -79,6 +97,13 @@ flowchart TD
     A -->|Run and gun| G["Locked-timestep craft title<br/>(exception, not a kit)"]
 ```
 
-## Status
+</details>
+
+<details>
+<summary><strong>Status</strong></summary>
 
 Draft 0.2 — axes 1–11 (the four shape axes plus scope class, asset-pipeline reuse, content-production load, dual-target cost, determinism/testability class, time-to-playable, and slate synergy), with the selection method; the worked example is docs/SLATE-SCORING.md.
+
+</details>
+
+</div>
